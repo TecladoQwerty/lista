@@ -7,7 +7,7 @@ https://stmv5.livecastv.com/remansotv/remansotv/playlist.m3u8
 
 #EXTINF:31,group-title="Entre_Rios",Canal 2 Gualeguay Entre Rios
 #EXTVLCOPT:network-caching=10000
-https://stream.arcast.host:8443/gualeguay/gualeguay/chunklist_w1280904504.m3u8
+https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
 
 #EXTINF:31,group-title="Entre_Rios",Canal 5 Colonia Avellaneda Entre Rios
 #EXTVLCOPT:network-caching=10000
@@ -15,7 +15,7 @@ https://stream.arcast.host:8443/gualeguay/gualeguay/chunklist_w1280904504.m3u8
 
 #EXTINF:31,group-title="Entre_Rios",Canal 6 Entre Rios
 #EXTVLCOPT:network-caching=10000
-https://sae12.playlist.ttvnw.net/v1/playlist/CsoHHrKP_wDgNAfOm1bDzOJLGOEZvcxYM5yrcWXZbYp--XkqwZ-leQu_GRPIyqapoD1CVE8Y9y6y6VvwrbkRUq7YwTFGDJNFFIPYvPR26TDgvqyxXM6aeW3FvAW0anDMfH6ppSeoB0RGU98_5PDV5JRc-AxWVQHU68Pwq-Sca-HUtMuvt2bl9ZoxM6oAG89nxwMsl7pLqhdljJpPNoqHxObOsfqvdDcq5ZmUEeYMeQan163vTNm4PqrYkXSCpUafqxFpU04IeLVIGCXTKcLASsWNZoPYjkTF_2d8rfexKRw749KqhtRtPmh-WixYjJruDIZq6aTRRxvzT8yEcZiBwdz7MssoF9dLPDO5tyHMLccAmhESQK9Z3DMc3yEK38U6K0n-Izs_wAXFJZ4R0nAbhLdbEoPJ6EayO9w_9VFj_RE0YBQznVrUbgTWESzA2m8rdb9Xe6kpvScsWg2QqFxPBTBfHKkElPAUpdqzDKiNniy3ZVOANn1lGtNVRWiH3wXzZ_wvw-soeqVe6fDhOApekgYjg0J-_KZpDK0U6L0CsjDT_6HsXwUkStrnUtj63g2b5oMKxaooI-MKPU_w5rZnaMAjgVTHr6gLzIlKqAlnaka9adJpP6j6kERXE94ZLhJ3qv4FXhr3N-YcakgRBOCBXvqF-VQcHPB7Pbzja2GJxuQ8ryuRglyhmusANhzUPMq7_JoV7uTwJXcKHezcN13fMacstOurKcxthFbvu8WYGUyUYJYL-mS8Cx3p1lidzEFjEMZwR4H54cac-Xa32nyaK86z9vsXsdIWo6LIZDa5X2MyPlbdxKdJm8_hd0qkx1BkU5Sy1gDZU6YCOAD6wx3uRK1eI56e9xefg0uHhGQ5KxWhYtCNlYONrfkP-OXh545u8YxMQabrGjhH_hsJQF2rCNpmqcCG9Q6JELZxCEoGloQ_vWigdck9I8Vii9axLu3ZaghRRlgDNYZpuzMUcWQQJOYG1LqSCpbTvH0eleOWEuuLzOMAgTO8q2vYAYcInN1vlnjxSI5bBe-MY4oUHLu5ouPLf5ZaYDm_dZlifRUB-2xsYiz0jQ-eHtFlGiupqjD0oeFPSJWOnFS_VcS9F0FRNMM1Xsol4x1SPKQ8EcPSMLFU492gGzx02kCEODXtwQ-MQGa6M2UFqCYUxM33DqVEsfCkU_H4soQJYDc3C8QFi_JKGoWhJNqXS_5W-0aBhFRCmd-faC29057UEIexuOvZ8uoU-fFsdyvqGgUZZC9n50OTOZPF9r-yzrUpyksg9WcCEQ1JMI1zk8IYpjOC8hoMj-dRLEKq3Imx-VolIAEqCXVzLWVhc3QtMjC8EA.m3u8
+#--------#https://sae12.playlist.ttvnw.net/v1/playlist/CsoHHrKP_wDgNAfOm1bDzOJLGOEZvcxYM5yrcWXZbYp--XkqwZ-leQu_GRPIyqapoD1CVE8Y9y6y6VvwrbkRUq7YwTFGDJNFFIPYvPR26TDgvqyxXM6aeW3FvAW0anDMfH6ppSeoB0RGU98_5PDV5JRc-AxWVQHU68Pwq-Sca-HUtMuvt2bl9ZoxM6oAG89nxwMsl7pLqhdljJpPNoqHxObOsfqvdDcq5ZmUEeYMeQan163vTNm4PqrYkXSCpUafqxFpU04IeLVIGCXTKcLASsWNZoPYjkTF_2d8rfexKRw749KqhtRtPmh-WixYjJruDIZq6aTRRxvzT8yEcZiBwdz7MssoF9dLPDO5tyHMLccAmhESQK9Z3DMc3yEK38U6K0n-Izs_wAXFJZ4R0nAbhLdbEoPJ6EayO9w_9VFj_RE0YBQznVrUbgTWESzA2m8rdb9Xe6kpvScsWg2QqFxPBTBfHKkElPAUpdqzDKiNniy3ZVOANn1lGtNVRWiH3wXzZ_wvw-soeqVe6fDhOApekgYjg0J-_KZpDK0U6L0CsjDT_6HsXwUkStrnUtj63g2b5oMKxaooI-MKPU_w5rZnaMAjgVTHr6gLzIlKqAlnaka9adJpP6j6kERXE94ZLhJ3qv4FXhr3N-YcakgRBOCBXvqF-VQcHPB7Pbzja2GJxuQ8ryuRglyhmusANhzUPMq7_JoV7uTwJXcKHezcN13fMacstOurKcxthFbvu8WYGUyUYJYL-mS8Cx3p1lidzEFjEMZwR4H54cac-Xa32nyaK86z9vsXsdIWo6LIZDa5X2MyPlbdxKdJm8_hd0qkx1BkU5Sy1gDZU6YCOAD6wx3uRK1eI56e9xefg0uHhGQ5KxWhYtCNlYONrfkP-OXh545u8YxMQabrGjhH_hsJQF2rCNpmqcCG9Q6JELZxCEoGloQ_vWigdck9I8Vii9axLu3ZaghRRlgDNYZpuzMUcWQQJOYG1LqSCpbTvH0eleOWEuuLzOMAgTO8q2vYAYcInN1vlnjxSI5bBe-MY4oUHLu5ouPLf5ZaYDm_dZlifRUB-2xsYiz0jQ-eHtFlGiupqjD0oeFPSJWOnFS_VcS9F0FRNMM1Xsol4x1SPKQ8EcPSMLFU492gGzx02kCEODXtwQ-MQGa6M2UFqCYUxM33DqVEsfCkU_H4soQJYDc3C8QFi_JKGoWhJNqXS_5W-0aBhFRCmd-faC29057UEIexuOvZ8uoU-fFsdyvqGgUZZC9n50OTOZPF9r-yzrUpyksg9WcCEQ1JMI1zk8IYpjOC8hoMj-dRLEKq3Imx-VolIAEqCXVzLWVhc3QtMjC8EA.m3u8
 
 #EXTINF:31,group-title="Entre_Rios",Canal 9 Litoral Entre Rios
 #EXTVLCOPT:network-caching=10000
@@ -64,11 +64,11 @@ https://stm10.voxhd.com.br:12062/;
 
 #EXTINF:31,group-title="CABLE_Deportes", TNT Sports
 #EXTVLCOPT:network-caching=10000
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+http://181.78.79.131:8000/play/a0q9
 
 #EXTINF:31,group-title="CABLE_Deportes", ESPN Premium
 #EXTVLCOPT:network-caching=10000
-http://158.172.155.130:8000/play/a0ao/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
 #EXTINF:31,group-title="CABLE_Deportes", TYC Sports
 #EXTVLCOPT:network-caching=10000
@@ -80,15 +80,15 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 
 #EXTINF:31,group-title="CABLE_Deportes", Fox Sports
 #EXTVLCOPT:network-caching=10000
-http://138.59.227.20:8000/play/a085/index.m3u8
+#--------#http://138.59.227.20:8000/play/a085/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Deportes", Fox Sports OPC 2
 #EXTVLCOPT:network-caching=10000
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#--------#http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 
 #EXTINF:31,group-title="CABLE_Deportes", ESPN 5
 #EXTVLCOPT:network-caching=10000
-http://181.78.12.119:16123/play/ch19/index.m3u8
+#--------#http://181.78.12.119:16123/play/ch19/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Deportes", Red Bull Tv Es
 #EXTVLCOPT:network-caching=10000
@@ -124,9 +124,9 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTVLCOPT:network-caching=10000
 http://45.171.64.30:6060/play/a03i/index.m3u8
 
-#EXTINF:31,group-title="CABLE_Peliculas/Series", TNT Argentina
+#EXTINF:31,group-title="CABLE_Peliculas/Series", TNT Latin America
 #EXTVLCOPT:network-caching=10000
-http://45.134.141.161:2200/ARG/TNT/index.m3u8
+http://45.171.64.30:6060/play/a03i/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Peliculas/Series", TNT Colombia
 #EXTVLCOPT:network-caching=10000
@@ -146,7 +146,7 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:31,group-title="CABLE_Peliculas/Series", HBO+
 #EXTVLCOPT:network-caching=10000
-http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
+#--------#http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Peliculas/Series", Star Channel Sur
 #EXTVLCOPT:network-caching=10000
@@ -182,7 +182,7 @@ https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 
 #EXTINF:31,group-title="CABLE_Peliculas/Series", Golden Edge
 #EXTVLCOPT:network-caching=10000
-http://38.19.41.46:8081/GOLDENEDGE/index.m3u8
+#--------#http://38.19.41.46:8081/GOLDENEDGE/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Peliculas/Series", Golden Plus
 #EXTVLCOPT:network-caching=10000
@@ -201,9 +201,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 
 
 
-#EXTINF:31,group-title="CABLE_Documentales/Reality", E! Mexico
+#EXTINF:31,group-title="CABLE_Documentales/Reality", E! Latin America Andes
 #EXTVLCOPT:network-caching=10000
-http://72.1.184.5:8089/play/a05d/index.m3u8
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 
 #EXTINF:31,group-title="CABLE_Documentales/Reality", Discovery Channel Sur
 #EXTVLCOPT:network-caching=10000
@@ -227,11 +227,7 @@ https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
 
 #EXTINF:31,group-title="CABLE_Documentales/Reality", Animal Planet
 #EXTVLCOPT:network-caching=10000
-http://190.128.214.97:64333/play/a01n/index.m3u8
-
-#EXTINF:31,group-title="CABLE_Documentales/Reality", History Channel Sur
-#EXTVLCOPT:network-caching=10000
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+#--------#http://190.128.214.97:64333/play/a01n/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Documentales/Reality", History Channel Sur
 #EXTVLCOPT:network-caching=10000
@@ -261,7 +257,7 @@ https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Depor TV Buenos Aires
 #EXTVLCOPT:network-caching=10000
-http://158.172.155.130:8000/play/a09y/index.m3u8
+#--------#http://158.172.155.130:8000/play/a09y/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", El Trece Buenos Aires
 #EXTVLCOPT:network-caching=10000
@@ -269,18 +265,18 @@ https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Encuentro Buenos Aires
 #EXTVLCOPT:network-caching=10000
-http://138.59.227.20:8000/play/a05s/index.m3u8
+#--------#http://138.59.227.20:8000/play/a05s/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Telefe
 http://45.173.231.22:8000/play/a053/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Telefe Buenos Aires
 #EXTVLCOPT:network-caching=10000
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+http://200.115.120.1:8000/play/ca016/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Telefe Internacional
 #EXTVLCOPT:network-caching=10000
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+#--------#http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", NET TV Buenos Aires CABA
 #EXTVLCOPT:network-caching=10000
@@ -296,11 +292,11 @@ https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", A24 Buenos Aires
 #EXTVLCOPT:network-caching=10000
-http://138.59.227.20:8000/play/a05u/index.m3u8
+https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", TN
 #EXTVLCOPT:network-caching=10000
-http://158.172.155.130:8000/play/a0dp/index.m3u8
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Argentinisima Satelital Buenos Aires
 #EXTVLCOPT:network-caching=10000
@@ -350,7 +346,7 @@ http://204.199.3.2/.m3u8
 
 #EXTINF:31,group-title="Musica", WoxTV
 #EXTVLCOPT:network-caching=10000
-https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8
+https://www.woxtv.net/senal/woxtv.m3u8
 
 #EXTINF:31,group-title="Musica", VM Latino
 #EXTVLCOPT:network-caching=10000
@@ -391,7 +387,7 @@ http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
 #EXTINF:31,group-title="Chaco", Chaco TV Chaco
 #EXTVLCOPT:network-caching=10000
-https://5b7ecefab6325.streamlock.net/Streamtv/chacotv/playlist.m3u8
+#--------#https://5b7ecefab6325.streamlock.net/Streamtv/chacotv/playlist.m3u8
 
 
 
@@ -472,7 +468,7 @@ https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
 #EXTINF:31,group-title="Santa_Fe",Aire de Santa Fe
 #EXTVLCOPT:network-caching=10000
-https://unlimited1-us.dps.live/airedesantafetv/airedesantafetv.smil/playlist.m3u8
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 
 
 
@@ -501,11 +497,11 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 
 #EXTINF:31,group-title="Internacionales", Red America Tv  BOLIVIA
 #EXTVLCOPT:network-caching=10000
-https://edge.enhdtv.com/redamerica/index.m3u8
+#--------#https://edge.enhdtv.com/redamerica/index.m3u8
 
 #EXTINF:31,group-title="Internacionales", Red Rubi  BOLIVIA
 #EXTVLCOPT:network-caching=10000
-https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8
+#--------#https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", Upea TV  BOLIVIA
 #EXTVLCOPT:network-caching=10000
@@ -513,7 +509,7 @@ https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
 
 #EXTINF:31,group-title="Internacionales",VTV Canal 17  BOLIVIA
 #EXTVLCOPT:network-caching=10000
-https://solo.disfrutaenlared.com:1936/vtvcanal/vtvcanal/playlist.m3u8
+http://190.181.61.93:8000/play/a00f/index.m3u8
 
 #EXTINF:31,group-title="Internacionales", Zuraca Tv  BOLIVIA
 #EXTVLCOPT:network-caching=10000
@@ -561,7 +557,7 @@ http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", Telebrunca  COSTA RICA
 #EXTVLCOPT:network-caching=10000
-https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
+#--------#https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", TeleSur  COSTA RICA
 #EXTVLCOPT:network-caching=10000
@@ -633,15 +629,15 @@ https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
 
 #EXTINF:31,group-title="Internacionales", TVC Network  EL SALVADOR
 #EXTVLCOPT:network-caching=10000
-https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8
+#--------#https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8
 
 #EXTINF:31,group-title="Internacionales", Sil Tv  GUATEMALA
 #EXTVLCOPT:network-caching=10000
-https://live20.bozztv.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
+https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", Sol Tv  GUATEMALA
 #EXTVLCOPT:network-caching=10000
-https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
+#--------#https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
 
 #EXTINF:31,group-title="Internacionales", TV Florencia  GUATEMALA
 #EXTVLCOPT:network-caching=10000
@@ -650,6 +646,10 @@ https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 #EXTINF:31,group-title="Internacionales", Vision TV  GUATEMALA
 #EXTVLCOPT:network-caching=10000
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
+
+#EXTINF:31,group-title="Internacionales", Sol TV GUINEA ECUATORIAL
+#EXTVLCOPT:network-caching=10000
+https://stream.solmediaeg.com/soltv/soltv.m3u8
 
 #EXTINF:31,group-title="Internacionales", RSV  HONDURAS
 #EXTVLCOPT:network-caching=10000
@@ -665,7 +665,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
 #EXTINF:31,group-title="Internacionales", Tele UV  MEXICO
 #EXTVLCOPT:network-caching=10000
-https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
+#--------#https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", Telemetro  PANAMA
 #EXTVLCOPT:network-caching=10000
@@ -677,7 +677,7 @@ http://181.78.121.15:8000/play/a001/index.m3u8
 
 #EXTINF:31,group-title="Internacionales", MiTV  PARAGUAY
 #EXTVLCOPT:network-caching=10000
-https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
+#--------#https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", NEX  PERU
 #EXTVLCOPT:network-caching=10000
@@ -717,7 +717,7 @@ https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales",Wata Vision  VENEZUELA
 #EXTVLCOPT:network-caching=10000
-https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 
 #EXTINF:31,group-title="Internacionales",TVM Para ti  VENEZUELA
 #EXTVLCOPT:network-caching=10000
