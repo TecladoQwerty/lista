@@ -64,7 +64,7 @@ https://stm10.voxhd.com.br:12062/;
 
 #EXTINF:31,group-title="CABLE_Deportes", TNT Sports
 #EXTVLCOPT:network-caching=10000
-http://181.78.79.131:8000/play/a0q9
+https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
 #EXTINF:31,group-title="CABLE_Deportes", ESPN Premium
 #EXTVLCOPT:network-caching=10000
@@ -196,6 +196,10 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_en
 #EXTVLCOPT:network-caching=10000
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 
+#EXTINF:31,group-title="CABLE_Peliculas/Series", Nickelodeon Classic
+#EXTVLCOPT:network-caching=10000
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
+
 
 
 
@@ -268,7 +272,8 @@ https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 #--------#http://138.59.227.20:8000/play/a05s/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
+#EXTVLCOPT:network-caching=10000
+#--------#http://45.173.231.22:8000/play/a053/index.m3u8
 
 #EXTINF:31,group-title="Nacionales_y_AMBA", Telefe Buenos Aires
 #EXTVLCOPT:network-caching=10000
@@ -338,11 +343,33 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 #EXTVLCOPT:network-caching=10000
 http://204.199.3.2/.m3u8
 
+#EXTINF:31,group-title="Nacionales_y_AMBA", Quantica TV Buenos Aires
+#EXTVLCOPT:network-caching=10000
+https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
 
 
 
 
 
+#EXTINF:31,group-title="Musica", MTV Rocks 1
+#EXTVLCOPT:network-caching=10000
+https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
+
+#EXTINF:31,group-title="Musica", MTV Rocks 2
+#EXTVLCOPT:network-caching=10000
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
+
+#EXTINF:31,group-title="Musica", MTV Classics 1
+#EXTVLCOPT:network-caching=10000
+https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
+
+#EXTINF:31,group-title="Musica", MTV Classics 2
+#EXTVLCOPT:network-caching=10000
+https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
+
+#EXTINF:31,group-title="Musica", MTV Classics 3
+#EXTVLCOPT:network-caching=10000
+https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 
 #EXTINF:31,group-title="Musica", WoxTV
 #EXTVLCOPT:network-caching=10000
@@ -367,6 +394,27 @@ https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
 #EXTINF:31,group-title="Musica", Retromusica Television
 #EXTVLCOPT:network-caching=10000
 https://vdochile.com:3864/stream/play.m3u8
+
+#EXTINF:31,group-title="Musica", Radio zona 90.3
+#EXTVLCOPT:network-caching=10000
+https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
+
+#EXTINF:31,group-title="Musica", Radio Usach
+#EXTVLCOPT:network-caching=10000
+https://rusach2.janus.cl/playlist/stream.m3u8
+
+#EXTINF:31,group-title="Musica", Radio universitaria San Andres
+#EXTVLCOPT:network-caching=10000
+https://edge.enhdtv.com/8054/index.m3u8
+
+#EXTINF:31,group-title="Musica", Radio Rumba TV
+#EXTVLCOPT:network-caching=10000
+https://tv.sistemasandinos.org/rumbatv/video.m3u8
+
+#EXTINF:31,group-title="Musica", Radio Realpolitik
+#EXTVLCOPT:network-caching=10000
+https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
+
 
 
 
@@ -403,8 +451,9 @@ https://nd106.republicaservers.com:4433/c7827.mp4
 
 
 
-
-
+#EXTINF:31,group-title="Chubut", Radiocanal Cordoba
+#EXTVLCOPT:network-caching=10000
+http://204.199.3.2/.m3u8
 
 
 
@@ -439,13 +488,18 @@ http://arcast.net:1935/mp/mp/playlist.m3u8
 
 #EXTINF:31,group-title="Neuquen", RTN (Argentina) Neuquen
 #EXTVLCOPT:network-caching=10000
-https://media.neuquen.gov.ar/rtn/television/media.m3u8
+#--------#https://media.neuquen.gov.ar/rtn/television/media.m3u8
 
 #EXTINF:31,group-title="Neuquen", Senillosa Tv Neuquen
 #EXTVLCOPT:network-caching=10000
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
 
 
+
+
+#EXTINF:31,group-title="Neuquen", Neox Tv Salta
+#EXTVLCOPT:network-caching=10000
+https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 
 
 
@@ -571,6 +625,18 @@ http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
 #EXTVLCOPT:network-caching=10000
 https://k20.usastreams.com:8081/tvsur/index.m3u8
 
+#EXTINF:31,group-title="Internacionales", Montecristi digital 8  DOMINICANA
+#EXTVLCOPT:network-caching=10000
+https://soportedvb.click:3400/live/montecristitvlive.m3u8
+
+#EXTINF:31,group-title="Internacionales", Orbit tv  DOMINICANA
+#EXTVLCOPT:network-caching=10000
+https://edge.essastream.com/orbittv/index.m3u8
+
+#EXTINF:31,group-title="Internacionales", Ready Tv canal 6  DOMINICANA
+#EXTVLCOPT:network-caching=10000
+https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
+
 #EXTINF:31,group-title="Internacionales", Rocavision Tv  DOMINICANA
 #EXTVLCOPT:network-caching=10000
 https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
@@ -581,7 +647,7 @@ https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8
 
 #EXTINF:31,group-title="Internacionales", Romana Tv Canal 42  DOMINICANA
 #EXTVLCOPT:network-caching=10000
-https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8
+#--------#https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8
 
 #EXTINF:31,group-title="Internacionales", Santa Cruz Tv  DOMINICANA
 #EXTVLCOPT:network-caching=10000
@@ -631,6 +697,10 @@ https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
 #EXTVLCOPT:network-caching=10000
 #--------#https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8
 
+#EXTINF:31,group-title="Internacionales", Nim tv  GUATEMALA
+#EXTVLCOPT:network-caching=10000
+https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
+
 #EXTINF:31,group-title="Internacionales", Sil Tv  GUATEMALA
 #EXTVLCOPT:network-caching=10000
 https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
@@ -647,7 +717,7 @@ https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 #EXTVLCOPT:network-caching=10000
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 
-#EXTINF:31,group-title="Internacionales", Sol TV GUINEA ECUATORIAL
+#EXTINF:31,group-title="Internacionales", Sol TV  GUINEA ECUATORIAL
 #EXTVLCOPT:network-caching=10000
 https://stream.solmediaeg.com/soltv/soltv.m3u8
 
@@ -663,6 +733,10 @@ https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTVLCOPT:network-caching=10000
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
+#EXTINF:31,group-title="Internacionales", PopCorn Central  MEXICO
+#EXTVLCOPT:network-caching=10000
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+
 #EXTINF:31,group-title="Internacionales", Tele UV  MEXICO
 #EXTVLCOPT:network-caching=10000
 #--------#https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
@@ -670,6 +744,10 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:31,group-title="Internacionales", Telemetro  PANAMA
 #EXTVLCOPT:network-caching=10000
 http://181.78.121.15:8000/play/a001/index.m3u8
+
+#EXTINF:31,group-title="Internacionales", Next HD  PARAGUAY
+#EXTVLCOPT:network-caching=10000
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 
 #EXTINF:31,group-title="Internacionales", RCC TV  PARAGUAY
 #EXTVLCOPT:network-caching=10000
@@ -679,9 +757,26 @@ http://181.78.121.15:8000/play/a001/index.m3u8
 #EXTVLCOPT:network-caching=10000
 #--------#https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 
+
+#EXTINF:31,group-title="Internacionales", Milenial TV  PERU
+#EXTVLCOPT:network-caching=10000
+https://www.milenial.news/salida/milenial.m3u8
+
+#EXTINF:31,group-title="Internacionales", Nativa tv satipo  PERU
+#EXTVLCOPT:network-caching=10000
+https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8
+
 #EXTINF:31,group-title="Internacionales", NEX  PERU
 #EXTVLCOPT:network-caching=10000
 https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
+
+#EXTINF:31,group-title="Internacionales", Primavera 15  PERU
+#EXTVLCOPT:network-caching=10000
+https://mc.servidor.stream:19360/8244/8244.m3u8
+
+#EXTINF:31,group-title="Internacionales", Qollasuyo tv  PERU
+#EXTVLCOPT:network-caching=10000
+https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales", RSelvaTV  PERU
 #EXTVLCOPT:network-caching=10000
