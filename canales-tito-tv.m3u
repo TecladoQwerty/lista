@@ -62,6 +62,10 @@ https://stm10.voxhd.com.br:12062/;
 
 
 
+
+
+
+
 #EXTINF:31,group-title="[CABLE] Deportes", TNT Sports
 #EXTVLCOPT:network-caching=10000
 https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
@@ -93,6 +97,9 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 #EXTINF:31,group-title="[CABLE] Deportes", Red Bull Tv Es
 #EXTVLCOPT:network-caching=10000
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+
+
+
 
 
 
@@ -192,6 +199,10 @@ http://45.5.118.152:8000/play/a03p/index.m3u8
 #EXTVLCOPT:network-caching=10000
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
 
+#EXTINF:31,group-title="[CABLE] Peliculas / Series", Xtrema Accion
+#EXTVLCOPT:network-caching=10000
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+
 #EXTINF:31,group-title="[CABLE] Peliculas / Series", Tooncast
 #EXTVLCOPT:network-caching=10000
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
@@ -199,6 +210,10 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:31,group-title="[CABLE] Peliculas / Series", Nickelodeon Classic
 #EXTVLCOPT:network-caching=10000
 https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
+
+
+
+
 
 
 
@@ -247,6 +262,21 @@ https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
 
 
 
+
+
+
+#EXTINF:31,group-title="Noticias", Canal 26 Buenos Aires
+#EXTVLCOPT:network-caching=10000
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+
+#EXTINF:31,group-title="Noticias", TN
+#EXTVLCOPT:network-caching=10000
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
+
+#EXTINF:31,group-title="Noticias", A24 Buenos Aires
+#EXTVLCOPT:network-caching=10000
+https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
+
 #EXTINF:31,group-title="Noticias",RT en Español  RUSIA
 #EXTVLCOPT:network-caching=10000
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
@@ -260,93 +290,78 @@ https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
 
 
 
-#EXTINF:31,group-title="Nacionales y AMBA", Depor TV Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", Depor TV
 #EXTVLCOPT:network-caching=10000
 #--------#http://158.172.155.130:8000/play/a09y/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", El Trece Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", El Trece
 #EXTVLCOPT:network-caching=10000
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Encuentro Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", Encuentro
 #EXTVLCOPT:network-caching=10000
 #--------#http://138.59.227.20:8000/play/a05s/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Telefe
+#EXTINF:31,group-title="CABA y PBA", Telefe
 #EXTVLCOPT:network-caching=10000
 #--------#http://45.173.231.22:8000/play/a053/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Telefe Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", Telefe
 #EXTVLCOPT:network-caching=10000
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Telefe Internacional
+#EXTINF:31,group-title="CABA y PBA", Telefe Internacional
 #EXTVLCOPT:network-caching=10000
 #--------#http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", NET TV Buenos Aires CABA
+#EXTINF:31,group-title="CABA y PBA", NET TV
 #EXTVLCOPT:network-caching=10000
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", TELEMAX
+#EXTINF:31,group-title="CABA y PBA", TELEMAX
 #EXTVLCOPT:network-caching=10000
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Gen TV Buenos Aires CABA
+#EXTINF:31,group-title="CABA y PBA", Gen TV
 #EXTVLCOPT:network-caching=10000
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", A24 Buenos Aires
-#EXTVLCOPT:network-caching=10000
-https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
-
-#EXTINF:31,group-title="Nacionales y AMBA", TN
-#EXTVLCOPT:network-caching=10000
-https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
-
-#EXTINF:31,group-title="Nacionales y AMBA", Argentinisima Satelital Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", Argentinisima Satelital
 #EXTVLCOPT:network-caching=10000
 https://stream1.sersat.com/hls/argentinisima.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Bayres TV Buenos Aires CABA
+#EXTINF:31,group-title="CABA y PBA", Bayres TV
 #EXTVLCOPT:network-caching=10000
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", BVC Buenos Aires Bahia Blanca
+#EXTINF:31,group-title="CABA y PBA", BVC Bahia Blanca
 #EXTVLCOPT:network-caching=10000
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Canal 3 Buenos Aires Pinamar
+#EXTINF:31,group-title="CABA y PBA", Canal 3 Pinamar
 #EXTVLCOPT:network-caching=10000
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Celta TV Buenos Aires Tres Arroyos
+#EXTINF:31,group-title="CABA y PBA", Celta TV Tres Arroyos
 #EXTVLCOPT:network-caching=10000
 https://vivo.solumedia.com:19360/celta/celta.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Neo TV Buenos Aires Varela
+#EXTINF:31,group-title="CABA y PBA", Neo TV Florencio Varela
 #EXTVLCOPT:network-caching=10000
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Tele Junin Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", Tele Junin
 #EXTVLCOPT:network-caching=10000
 https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8
 
-#EXTINF:31,group-title="Nacionales y AMBA", Canal 26 Buenos Aires
-#EXTVLCOPT:network-caching=10000
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-
-#EXTINF:31,group-title="Nacionales y AMBA", Xtrema Accion
-#EXTVLCOPT:network-caching=10000
-https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
-
-#EXTINF:31,group-title="Nacionales y AMBA", Radiocanal Buenos Aires
-#EXTVLCOPT:network-caching=10000
-http://204.199.3.2/.m3u8
-
-#EXTINF:31,group-title="Nacionales y AMBA", Quantica TV Buenos Aires
+#EXTINF:31,group-title="CABA y PBA", Quantica TV Florencio Varela
 #EXTVLCOPT:network-caching=10000
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+
+
+
+
+
 
 
 
@@ -421,7 +436,11 @@ https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
 
 
 
-#EXTINF:31,group-title="Corrientes", Canal 5 Corrientes
+
+
+
+
+#EXTINF:31,group-title="Interior", Canal 5 [Corrientes]
 #EXTVLCOPT:network-caching=10000
 http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
 
@@ -429,12 +448,11 @@ http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
 
 
 
-
-#EXTINF:31,group-title="Chaco", Canal 9 Chaco Resistencia
+#EXTINF:31,group-title="Interior", Canal 9 [Chaco]
 #EXTVLCOPT:network-caching=10000
 http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
-#EXTINF:31,group-title="Chaco", Chaco TV Chaco
+#EXTINF:31,group-title="Interior", Chaco TV [Chaco]
 #EXTVLCOPT:network-caching=10000
 #--------#https://5b7ecefab6325.streamlock.net/Streamtv/chacotv/playlist.m3u8
 
@@ -442,17 +460,15 @@ http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
 
 
-
-
-
-#EXTINF:31,group-title="Chubut", Canal 12 Web Chubut
+#EXTINF:31,group-title="Interior", Canal 12 Web [Chubut]
 #EXTVLCOPT:network-caching=10000
-https://nd106.republicaservers.com:4433/c7827.mp4
+#--------#https://nd106.republicaservers.com:4433/c7827.mp4
 
 
 
 
-#EXTINF:31,group-title="Chubut", Radiocanal Cordoba
+
+#EXTINF:31,group-title="Interior", Radiocanal [Cordoba]
 #EXTVLCOPT:network-caching=10000
 http://204.199.3.2/.m3u8
 
@@ -460,7 +476,7 @@ http://204.199.3.2/.m3u8
 
 
 
-#EXTINF:31,group-title="La Pampa", Canal 3 La Pampa
+#EXTINF:31,group-title="Interior", Canal 3 [La Pampa]
 #EXTVLCOPT:network-caching=10000
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 
@@ -468,10 +484,7 @@ https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 
 
 
-
-
-
-#EXTINF:31,group-title="La Rioja", Canal 13 La Rioja
+#EXTINF:31,group-title="Interior", Canal 13 [La Rioja]
 #EXTVLCOPT:network-caching=10000
 http://arcast.net:1935/mp/mp/playlist.m3u8
 
@@ -479,23 +492,19 @@ http://arcast.net:1935/mp/mp/playlist.m3u8
 
 
 
-
-
-
-
-
-
-
-
-#EXTINF:31,group-title="Neuquen", RTN (Argentina) Neuquen
+#EXTINF:31,group-title="Interior", RTN (Argentina) [Neuquen]
 #EXTVLCOPT:network-caching=10000
 #--------#https://media.neuquen.gov.ar/rtn/television/media.m3u8
 
-#EXTINF:31,group-title="Neuquen", Senillosa Tv Neuquen
+#EXTINF:31,group-title="Interior", Senillosa Tv [Neuquen]
 #EXTVLCOPT:network-caching=10000
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
 
-#EXTINF:31,group-title="Neuquen", Neox Tv Salta
+
+
+
+
+#EXTINF:31,group-title="Interior", Neox Tv [Salta]
 #EXTVLCOPT:network-caching=10000
 https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 
@@ -503,11 +512,11 @@ https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 
 
 
-#EXTINF:31,group-title="San Juan", Canal 34 San Juan
+#EXTINF:31,group-title="Interior", Canal 34 [San Juan]
 #EXTVLCOPT:network-caching=10000
 http://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
 
-#EXTINF:31,group-title="San Juan", Telesol San Juan
+#EXTINF:31,group-title="Interior", Telesol [San Juan]
 #EXTVLCOPT:network-caching=10000
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
@@ -515,10 +524,7 @@ https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 
 
 
-
-
-
-#EXTINF:31,group-title="Santa Fe",Aire de Santa Fe
+#EXTINF:31,group-title="Interior",Aire de Santa Fe [Santa Fe]
 #EXTVLCOPT:network-caching=10000
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 
@@ -526,13 +532,9 @@ https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 
 
 
-
-#EXTINF:31,group-title="Santiago Del Estero", Canal 7 Santiago Del Estero
+#EXTINF:31,group-title="Interior", Canal 7 [Santiago Del Estero]
 #EXTVLCOPT:network-caching=10000
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-
-
-
 
 
 
