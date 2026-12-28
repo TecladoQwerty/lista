@@ -62,7 +62,7 @@ https://stm10.voxhd.com.br:12062/;
 
 
 
-#EXTINF:31,group-title="CABLE_Deportes", TNT Sports
+#EXTINF:31,group-title="[CABLE] Deportes", TNT Sports
 #EXTVLCOPT:network-caching=10000
 https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
@@ -241,7 +241,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTVLCOPT:network-caching=10000
 https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
 
-
+#EXTINF:31,group-title="Internacionales",RT en Español  RUSIA
+#EXTVLCOPT:network-caching=10000
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
 
 
 
@@ -805,10 +807,6 @@ https://live.obslivestream.com/viaaltomayomux/index.m3u8
 #EXTINF:31,group-title="Internacionales", Yurimaguas TV  PERU
 #EXTVLCOPT:network-caching=10000
 https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
-
-#EXTINF:31,group-title="Internacionales",RT en Español  RUSIA
-#EXTVLCOPT:network-caching=10000
-https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
 
 #EXTINF:31,group-title="Internacionales",Wata Vision  VENEZUELA
 #EXTVLCOPT:network-caching=10000
