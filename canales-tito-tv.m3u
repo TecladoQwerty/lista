@@ -155,10 +155,6 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTVLCOPT:network-caching=10000
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
-#EXTINF:31,group-title="[CABLE] Peliculas / Series", Studio Universal Sur
-#EXTVLCOPT:network-caching=10000
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
-
 #EXTINF:31,group-title="[CABLE] Peliculas / Series", Studio Universal
 #EXTVLCOPT:network-caching=10000
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
